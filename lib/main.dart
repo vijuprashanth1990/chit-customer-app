@@ -15,7 +15,7 @@ final GoogleSignIn _googleSignIn = GoogleSignIn(
 String? idToken = "";
 
 final paymentListAppUrl =
-    "https://script.google.com/macros/s/AKfycbyehejehLZFasnA-cS-Fiq2_nRPcYgZAh21VK-vcP2XAUS_c_Y5gh7OoxZ6y8e195Qe/exec"; // Replace with deployed script URL
+    "https://script.google.com/macros/s/AKfycbw-NLaFv1CDmVCqs35P2aXe73UK7077CTQFt47z91YhCgGablN0L0iTDEh2yYqEwleP/exec"; // Replace with deployed script URL
 
 final groupWiseAppUrl =
     "https://script.google.com/macros/s/AKfycbwNakT7aAyWBLIfywR3tlEBrHhgcz9vijhK_mpgqv2YdDLb4S-kKvHhMQSQuPLHpuBt/exec";

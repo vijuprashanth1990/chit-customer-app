@@ -18,7 +18,7 @@ final paymentListAppUrl =
     "https://script.google.com/macros/s/AKfycbw-NLaFv1CDmVCqs35P2aXe73UK7077CTQFt47z91YhCgGablN0L0iTDEh2yYqEwleP/exec"; // Replace with deployed script URL
 
 final groupWiseAppUrl =
-    "https://script.google.com/macros/s/AKfycbwNakT7aAyWBLIfywR3tlEBrHhgcz9vijhK_mpgqv2YdDLb4S-kKvHhMQSQuPLHpuBt/exec";
+    "https://script.google.com/macros/s/AKfycbyCsHgCa7j8LMC8ZChmLX__xZCzzkcByNHS2UkrvxAHhWwaGnLfteu7snDijVhCr0oI/exec";
 
 class PaymentListApp extends StatelessWidget {
   const PaymentListApp({super.key});

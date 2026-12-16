@@ -15,7 +15,7 @@ final GoogleSignIn _googleSignIn = GoogleSignIn(
 String? idToken = "";
 
 final paymentListAppUrl =
-    "https://script.google.com/macros/s/AKfycbw-NLaFv1CDmVCqs35P2aXe73UK7077CTQFt47z91YhCgGablN0L0iTDEh2yYqEwleP/exec"; // Replace with deployed script URL
+    "https://script.google.com/macros/s/AKfycbyLnDF8ZAsnW1P0gSIM4Kz1NcKZbk3T_WVYiwiB6-c23q4vPwyH4Me8c8MxFNnZ1cfS/exec"; // Replace with deployed script URL
 
 final groupWiseAppUrl =
     "https://script.google.com/macros/s/AKfycbyCsHgCa7j8LMC8ZChmLX__xZCzzkcByNHS2UkrvxAHhWwaGnLfteu7snDijVhCr0oI/exec";
@@ -319,11 +319,12 @@ class DetailPage extends StatelessWidget {
                 _buildRow("Indv Grp Amt", row[21]),
                 _buildRow("Grp Amt", row[22]),
                 _buildRow("Prev Bal", row[24]),
-                _buildRow("Final Amt", row[25]),
-                _buildRow("Cash Collected Amt", row[26]),
-                _buildRow("Online Collected Amt", row[27]),
-                _buildRow("Real Balance", row[28]),
-                _buildRow("Previous Bal", row[29]),
+                _buildRow("Interrest Amt", row[25]),
+                _buildRow("Final Amt", row[26]),
+                _buildRow("Cash Collected Amt", row[27]),
+                _buildRow("Online Collected Amt", row[28]),
+                _buildRow("Real Balance", row[29]),
+                _buildRow("Prev Bal From", row[30]),
               ],
             ),
 

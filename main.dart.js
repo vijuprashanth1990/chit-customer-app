@@ -86237,7 +86237,7 @@ $0(){this.a.Q.scv(0,this.b)},
 $S:0}
 A.apB.prototype={
 $2(a,b){var s=null,r=this.a.d[b+1],q=J.ak(r)
-return new A.rr(new A.Ln(A.bJ(A.k(q.h(r,2))+" - "+A.k(q.h(r,3)),s,s,s,s,s,s,s),A.bJ("Area: "+A.k(q.h(r,4))+", Agent: "+A.k(q.h(r,5))+", Phone: "+A.k(q.h(r,6)),s,s,s,s,s,s,s),A.bJ("Group: "+A.k(q.h(r,19)),s,s,s,s,s,s,s),new A.apx(a,r),s),s)},
+return new A.rr(new A.Ln(A.bJ(A.k(q.h(r,2))+" - "+A.k(q.h(r,3)),s,s,s,s,s,s,s),A.bJ("Area: "+A.k(q.h(r,4))+", Agent: "+A.k(q.h(r,5))+", Phone: "+A.k(q.h(r,6)),s,s,s,s,s,s,s),A.bJ("Balance: "+A.k(q.h(r,29)),s,s,s,s,s,s,s),new A.apx(a,r),s),s)},
 $S:538}
 A.apx.prototype={
 $0(){var s=A.a9j(new A.apw(this.b),null,t.z)

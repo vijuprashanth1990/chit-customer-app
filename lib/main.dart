@@ -250,7 +250,7 @@ class _SearchPageState extends State<SearchPage> {
                           subtitle: Text(
                             "Area: ${row[4]}, Agent: ${row[5]}, Phone: ${row[6]}",
                           ),
-                          trailing: Text("Group: ${row[19]}"),
+                          trailing: Text("Balance: ${row[29]}"),
                           onTap: () {
                             Navigator.push(
                               context,
